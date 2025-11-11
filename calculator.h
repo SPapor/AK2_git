@@ -3,11 +3,12 @@
 
 class Calculator
 {
-    public:
-        int Add (double, double);
-        int Sub (double, double);
-        int Mul (double, double);
+public:
+    int Add(double, double);
+    int Sub(double, double);
+    int Mul(double, double);
+    double PowPlusHuge(double base, double exponent);
 };
 
-#endif//CALCULATOR_H
+#endif // CALCULATOR_H
 
